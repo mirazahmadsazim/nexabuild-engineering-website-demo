@@ -25,4 +25,4 @@ Update the company copy, address, phone number, images, and social links before 
 
 ## Credits and license
 
-This English-language redesign is adapted from the open-source Al-Zain company website by [Tareq Al-Kushari](https://github.com/TareqAlKushari/Company-Website). The upstream `LICENSE` file is retained; keep its copyright and permission notice with redistributed copies.
+I customized this Nexa Build website demo with English content, Nexa Build branding, Poppins typography, and an updated layout. The applicable license and copyright notice are preserved in the `LICENSE` file.
