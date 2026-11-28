@@ -9,16 +9,6 @@ A responsive English-language website demo for the fictional brand **Nexa Build 
 - Engineering service details and project gallery
 - Contact information
 
-## Run locally
-
-Open `index.html` in a browser, or run a local server from this folder:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
 ## Customize
 
 Update the company copy, address, phone number, images, and social links before publishing. Contact links currently use a reserved example email address and are placeholders. The demo does not include a message-processing backend.
